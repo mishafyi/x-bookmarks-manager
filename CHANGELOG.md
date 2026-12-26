@@ -1,0 +1,19 @@
+# Changelog
+
+What's new in each published version of [X Bookmarks Manager](README.md), newest first.
+
+## 0.1.1
+
+On Edge since December 26, 2026.
+
+- Rate it opens the extension's own page at Edge.
+- Posts that can't be read on X's other pages are no longer listed as errors of the extension.
+
+## 0.1.0
+
+On Edge since December 25, 2026.
+
+- The first version: one press brings all your bookmarks and your own posts, with a count, a stop and going on later.
+- Search by any word, by person, by month and by your own tags.
+- Export to CSV, Markdown, notes for Obsidian, JSON, a web page or PDF, with pictures and videos in one ZIP.
+- A copy in a folder of your choice, which brings everything back.
