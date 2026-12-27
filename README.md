@@ -12,7 +12,7 @@ Mozilla's approval. This repository holds its manual, sample files and [changelo
 
 1. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/aiolegikfcecobjciohldjcefmmkjepc) or
    [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ggbccconikbdiepgcmlafapbiacgacoo).
-2. Open it from the toolbar; a new extension hides behind the puzzle piece.
+2. Its page opens by itself. Later you open it from the toolbar; a new extension hides behind the puzzle piece.
 3. Press Get my bookmarks and posts. Your browser asks once for access to x.com, and the extension uses the sign-in you already have
    there: no password.
 4. Leave the tab open until it's done. Your bookmarks and the posts you wrote come in side by side, with a count for each.
