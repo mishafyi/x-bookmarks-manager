@@ -2,15 +2,16 @@
 
 Search your X (Twitter) bookmarks by any word, and export them with their pictures and videos.
 
-It's a free browser extension for [Edge](https://microsoftedge.microsoft.com/addons/detail/ggbccconikbdiepgcmlafapbiacgacoo).
-The versions for Chrome and Firefox wait for their stores' approval. This repository holds its manual, sample files and
-[changelog](CHANGELOG.md), not its source code.
+It's a free browser extension for [Chrome](https://chromewebstore.google.com/detail/aiolegikfcecobjciohldjcefmmkjepc) and
+[Edge](https://microsoftedge.microsoft.com/addons/detail/ggbccconikbdiepgcmlafapbiacgacoo). The version for Firefox waits for
+Mozilla's approval. This repository holds its manual, sample files and [changelog](CHANGELOG.md), not its source code.
 
 ![The word "bread" typed over saved posts, and the posts that hold it](images/find.jpg)
 
 ## Bring all your X bookmarks into your browser
 
-1. Add the extension from [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ggbccconikbdiepgcmlafapbiacgacoo).
+1. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/aiolegikfcecobjciohldjcefmmkjepc) or
+   [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ggbccconikbdiepgcmlafapbiacgacoo).
 2. Open it from the toolbar; a new extension hides behind the puzzle piece.
 3. Press Get my bookmarks and posts. Your browser asks once for access to x.com, and the extension uses the sign-in you already have
    there: no password.

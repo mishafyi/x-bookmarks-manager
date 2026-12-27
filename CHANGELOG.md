@@ -2,9 +2,15 @@
 
 What's new in each published version of [X Bookmarks Manager](README.md), newest first.
 
-## 0.1.1
+## 0.1.2
 
 On Edge since December 26, 2026.
+
+- After an install the extension's page opens by itself.
+
+## 0.1.1
+
+On Edge and Chrome since December 26, 2026.
 
 - Rate it opens the extension's own page at Edge.
 - Posts that can't be read on X's other pages are no longer listed as errors of the extension.
