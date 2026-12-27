@@ -4,7 +4,7 @@ What's new in each published version of [X Bookmarks Manager](README.md), newest
 
 ## 0.1.3
 
-On Chrome since December 26, 2026.
+On Edge and Chrome since December 26, 2026.
 
 - Anonymous usage counts help fix errors. They never hold a post, a name or a search, and Settings turns them off.
 - After an uninstall a short form asks why.
