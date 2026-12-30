@@ -11,7 +11,7 @@ On Edge and Chrome since December 26, 2026.
 
 ## 0.1.2
 
-On Edge since December 26, 2026.
+On Edge since December 26 and on Firefox since December 29, 2026.
 
 - After an install the extension's page opens by itself.
 
