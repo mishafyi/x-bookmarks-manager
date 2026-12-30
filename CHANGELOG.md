@@ -2,6 +2,13 @@
 
 What's new in each published version of [X Bookmarks Manager](README.md), newest first.
 
+## 0.2.0
+
+On Firefox and Edge since December 29, 2026, and with Chrome for review.
+
+- It asks first where to keep your posts: choose a folder, allow x.com, and everything comes. "Go on without a folder" keeps them in the browser only.
+- After a sync it says in which folder the copy lies.
+
 ## 0.1.3
 
 On Edge and Chrome since December 26, 2026.

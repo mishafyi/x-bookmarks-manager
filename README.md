@@ -15,9 +15,11 @@ It's a free browser extension for [Chrome](https://chromewebstore.google.com/det
    [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ggbccconikbdiepgcmlafapbiacgacoo) or
    [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/x-bookmarks-manager/).
 2. Its page opens by itself. Later you open it from the toolbar; a new extension hides behind the puzzle piece.
-3. Press Get my bookmarks and posts. Your browser asks once for access to x.com, and the extension uses the sign-in you already have
-   there: no password.
-4. Leave the tab open until it's done. Your bookmarks and the posts you wrote come in side by side, with a count for each.
+3. Choose a folder, such as a new one named "X bookmarks". Your posts go there as spreadsheets and a backup file, and stay if you remove
+   the extension. "Go on without a folder" keeps them in the browser only. Firefox has no such folder: there you go straight to the next step.
+4. Press Allow x.com and start (in Firefox: Get my bookmarks and posts). Your browser asks once for access to x.com, and the extension uses
+   the sign-in you already have there: no password.
+5. Leave the tab open until it's done. Your bookmarks and the posts you wrote come in side by side, with a count for each.
 
 The first sync reads the whole list, about a hundred bookmarks every few seconds, and waits when X asks it to. You can stop it: the next one
 goes on from there. Later syncs only look for what's new and take seconds. What you bookmark in this browser afterwards comes in by itself.
@@ -49,8 +51,8 @@ With one switch the pictures and videos come along in their best quality, all in
 
 ## Keep a copy
 
-In Settings, choose a folder: while the extension's page is open, it keeps a copy of all posts and tags there up to date. Save a copy
-makes the same file once. Bring back from a copy reads it on any computer.
+The folder you chose holds a copy of all posts and tags, kept up to date while the extension's page is open; Settings changes it. Save a
+copy makes the same file once, in Firefox too. Bring back from a copy reads it on any computer.
 
 To try the extension without an X account, bring back [this file](samples/saved-posts.json): 30 made-up posts.
 
