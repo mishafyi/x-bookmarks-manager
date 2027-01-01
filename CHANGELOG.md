@@ -2,9 +2,15 @@
 
 What's new in each published version of [X Bookmarks Manager](README.md), newest first.
 
+## 0.3.1
+
+On Chrome and Firefox since January 1, 2027, and with Edge for review.
+
+- The question for a rating is a card in the middle of the page now. It comes after the second sync or export that worked, from the next day on, and at most twice, a month apart.
+
 ## 0.3.0
 
-On Chrome and Firefox since January 1, 2027.
+On Chrome, Firefox and Edge since January 1, 2027.
 
 - A spreadsheet that is open in Excel no longer stops the copy in your folder: the other files are written, and the page names the one that is open.
 - "Sync now" asks for a folder first, if you have none, also when you press it right after the page has opened.
