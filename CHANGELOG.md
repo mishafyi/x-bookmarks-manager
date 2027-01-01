@@ -4,7 +4,7 @@ What's new in each published version of [X Bookmarks Manager](README.md), newest
 
 ## 0.3.1
 
-On Chrome and Firefox since January 1, 2027, and with Edge for review.
+On Chrome, Firefox and Edge since January 1, 2027.
 
 - The question for a rating is a card in the middle of the page now. It comes after the second sync or export that worked, from the next day on, and at most twice, a month apart.
 
