@@ -2,6 +2,12 @@
 
 What's new in each published version of [X Bookmarks Manager](README.md), newest first.
 
+## 0.3.2
+
+On Chrome, Firefox and Edge since January 2, 2027.
+
+- It speaks Russian too, which makes 14 languages.
+
 ## 0.3.1
 
 On Chrome, Firefox and Edge since January 1, 2027.
